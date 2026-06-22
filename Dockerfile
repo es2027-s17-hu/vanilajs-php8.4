@@ -1,4 +1,4 @@
-FROM php:8.4.0-apache
+FROM php:8.4-apache
 COPY --from=mlocati/php-extension-installer:latest \
     /usr/bin/install-php-extensions \
     /usr/local/bin/
